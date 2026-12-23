@@ -1,12 +1,45 @@
-## Hi there 👋
+<div align="center">
 
-<!--
+# Skaina
 
-**Here are some ideas to get you started:**
+**Proof of Reality.**  
+A verification-first Layer 1 network for cryptographic provenance, content authenticity, and dataset lineage.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+[![Website](https://img.shields.io/badge/Website-skaina.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://skaina.com)
+[![X](https://img.shields.io/badge/X-@SkainaX-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/SkainaX)
+
+</div>
+
+---
+
+### What We Build
+
+Skaina provides an immutable, instant-finality ledger for proving the **origin, integrity, and lineage** of digital media, files, and datasets—without exposing raw assets on-chain.
+
+1. **Fingerprint** — Hash media, files, or datasets locally on the client.
+2. **Attest** — Sign creator, publisher, or dataset metadata and licensing terms.
+3. **Anchor** — Commit compact digests, Merkle roots, and timestamps to Skaina Chain.
+4. **Verify** — Recompute a fingerprint and validate it against the anchored record.
+5. **Trace** — Link derived works back to parent proofs to establish verifiable lineage.
+
+---
+
+### Repositories
+
+* `skaina-network/contracts` — Core proof anchoring, attestation, and lineage smart contracts.
+* `skaina-network/sdk` — Client libraries for hashing, signing, and verifying proofs.
+* `skaina-network/docs` — Protocol specifications, architecture notes, and developer guides.
+
+*(Update or comment out links until each repository is public.)*
+
+---
+
+### Important Scope Note
+
+Skaina proves **cryptographic provenance** (that a specific artifact existed at a given time and was signed by a specific key). It does not attempt to adjudicate subjective truth or replace independent AI-detection systems.
+
+---
+
+<div align="center">
+  <sub><a href="https://skaina.com">skaina.com</a> · <a href="https://x.com/SkainaX">@SkainaX</a></sub>
+</div>
